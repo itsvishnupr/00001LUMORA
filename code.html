@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMORA | Crafted to Leave a Lasting Impression</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;family=Playfair+Display:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
+<!-- Lenis Smooth Scroll -->
+<link href="https://unpkg.com/lenis@1.1.13/dist/lenis.css" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#1f2020",
+                    "tertiary-fixed-dim": "#c9c6bf",
+                    "on-background": "#e4e2e1",
+                    "surface-variant": "#353535",
+                    "surface-container-lowest": "#0e0e0e",
+                    "outline": "#99907c",
+                    "primary": "#f2ca50",
+                    "secondary-fixed-dim": "#c9c6c5",
+                    "surface-bright": "#393939",
+                    "tertiary": "#d1cec7",
+                    "primary-container": "#d4af37",
+                    "outline-variant": "#4d4635",
+                    "deep-charcoal": "#1A1A1A",
+                    "on-secondary-container": "#bab8b7",
+                    "on-tertiary-fixed": "#1c1c17",
+                    "on-error-container": "#ffdad6",
+                    "on-error": "#690005",
+                    "matte-black": "#0B0B0B",
+                    "on-primary": "#3c2f00",
+                    "on-surface": "#e4e2e1",
+                    "on-secondary-fixed-variant": "#474646",
+                    "on-tertiary-container": "#464540",
+                    "primary-fixed-dim": "#e9c349",
+                    "warm-white": "#FFFFFF",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "inverse-surface": "#e4e2e1",
+                    "inverse-on-surface": "#303030",
+                    "secondary-fixed": "#e5e2e1",
+                    "on-surface-variant": "#d0c5af",
+                    "primary-fixed": "#ffe088",
+                    "on-primary-fixed": "#241a00",
+                    "on-primary-container": "#554300",
+                    "surface-container-low": "#1b1c1c",
+                    "success-green": "#16A34A",
+                    "surface-container-highest": "#353535",
+                    "surface": "#131313",
+                    "tertiary-container": "#b5b3ac",
+                    "error": "#ffb4ab",
+                    "soft-ivory": "#F9F6EE",
+                    "surface-dim": "#131313",
+                    "secondary": "#c9c6c5",
+                    "surface-container-high": "#2a2a2a",
+                    "on-tertiary-fixed-variant": "#474741",
+                    "error-container": "#93000a",
+                    "secondary-container": "#4a4949",
+                    "on-primary-fixed-variant": "#574500",
+                    "champagne-gold": "#D4AF37",
+                    "inverse-primary": "#735c00",
+                    "on-tertiary": "#31312b",
+                    "surface-tint": "#e9c349",
+                    "tertiary-fixed": "#e5e2db",
+                    "on-secondary": "#313030",
+                    "background": "#131313"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "80px",
+                    "unit": "8px",
+                    "margin-mobile": "24px",
+                    "section-padding": "120px",
+                    "gutter": "24px",
+                    "container-max-width": "1440px"
+            },
+            "fontFamily": {
+                    "display-hero": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"],
+                    "body-md": ["Montserrat"],
+                    "button-text": ["Montserrat"],
+                    "display-hero-mobile": ["Playfair Display"],
+                    "body-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "display-hero": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "0.03em", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "0.05em", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.2em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "button-text": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "display-hero-mobile": ["48px", {"lineHeight": "54px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "300"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0B0B0B;
+            cursor: none;
+            overflow-x: hidden;
+        }
+        #custom-cursor {
+            width: 8px;
+            height: 8px;
+            background: #D4AF37;
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 10000;
+            transition: transform 0.15s ease-out;
+        }
+        #cursor-glow {
+            width: 40px;
+            height: 40px;
+            background: rgba(212, 175, 55, 0.3);
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            filter: blur(10px);
+            transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+        }
+        .glass {
+            background: rgba(25, 25, 25, 0.6);
+            backdrop-filter: blur(12px);
+            border: 0.5px solid rgba(212, 175, 55, 0.2);
+        }
+        .product-card:hover .hover-zoom {
+            transform: scale(1.05);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B0B0B;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+        }
+        /* Ripple Effect */
+        .ripple {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            transform: scale(0);
+            animation: ripple-animation 0.6s linear;
+            pointer-events: none;
+        }
+        @keyframes ripple-animation {
+            to {
+                transform: scale(4);
+                opacity: 0;
+            }
+        }
+        .btn-ripple {
+            position: relative;
+            overflow: hidden;
+        }
+        #hero-canvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- Custom Cursor -->
+<div id="custom-cursor"></div>
+<div id="cursor-glow"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop py-unit bg-transparent transition-all duration-700 ease-in-out border-b border-transparent" id="main-nav">
+<div class="font-display-hero text-headline-md tracking-tighter text-primary">LUMORA</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-400 ease-in-out" href="#">Collections</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-400 ease-in-out" href="#">Fragrances</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-400 ease-in-out" href="#">The Story</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all duration-400 ease-in-out" href="#">Boutiques</a>
+</div>
+<div class="flex gap-6 items-center">
+<span class="material-symbols-outlined text-primary cursor-pointer scale-105 duration-400" data-icon="search">search</span>
+<span class="material-symbols-outlined text-primary cursor-pointer scale-105 duration-400" data-icon="person">person</span>
+<span class="material-symbols-outlined text-primary cursor-pointer scale-105 duration-400" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden" id="hero-section">
+<div class="absolute inset-0 z-0">
+<canvas id="hero-canvas"></canvas>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-matte-black"></div>
+</div>
+<div class="relative z-10 text-center max-w-4xl px-margin-mobile md:px-0" id="hero-content">
+<h1 class="font-display-hero text-display-hero-mobile md:text-display-hero mb-6 text-warm-white">Crafted to Leave a Lasting Impression</h1>
+<p class="font-body-lg text-body-lg mb-12 text-tertiary-fixed-dim">Discover the art of rare scents and timeless elegance.</p>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<button class="btn-ripple px-12 py-4 bg-champagne-gold text-matte-black font-button-text rounded-full hover:scale-105 transition-transform duration-400 glow-hover">Explore Collection</button>
+<button class="btn-ripple px-12 py-4 border border-champagne-gold text-champagne-gold font-button-text rounded-full hover:bg-champagne-gold/10 transition-all duration-400">Discover Luxury</button>
+</div>
+</div>
+</section>
+<!-- Featured Collection (Swiper) -->
+<section class="py-section-padding bg-matte-black overflow-hidden reveal">
+<div class="px-margin-desktop mb-16 flex justify-between items-end">
+<div>
+<h2 class="font-label-caps text-label-caps text-primary mb-2">CURATED FOR YOU</h2>
+<h3 class="font-headline-lg text-warm-white">The Signature Series</h3>
+</div>
+<div class="hidden md:flex gap-4">
+<button class="swiper-prev w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center text-primary hover:border-primary transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="swiper-next w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center text-primary hover:border-primary transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="swiper productSwiper px-margin-mobile md:px-margin-desktop !overflow-visible">
+<div class="swiper-wrapper">
+<!-- Card 1 -->
+<div class="swiper-slide product-card">
+<div class="relative group h-[500px] bg-deep-charcoal overflow-hidden rounded-lg">
+<img alt="Golden Oud" class="w-full h-full object-cover transition-transform duration-700 hover-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOh_u4L6qbwfqBZZhSgEyST8mrvk-DVdObTiBOCHTZ9Aivo9XPJ7wSn6TScstDudpPDtUlgSkdjirbaQpJ3uJEtHKHBL4_Iu_S-_FhLn4SLD2DrdqakYHap-OH1GP6X42rNo-azHM9ioOOlgC1tT5AxxyW5XSDSOoifu9qzBaD9tVLnP62c591k_bDqqzAZhbZzBBmdADF5Dl0_hb8Fdz67e0NGwGvgb3CY_KpBeaOcyxb5PSvlHwE4U9DWw-4Lh2vTRQDK_nS4ys"/>
+<div class="absolute bottom-0 left-0 w-full glass p-8 translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+<p class="font-label-caps text-[10px] text-primary mb-1">ORIENTAL WOOD</p>
+<h4 class="font-headline-md text-warm-white mb-2">Golden Oud</h4>
+<div class="flex justify-between items-center">
+<span class="text-champagne-gold font-body-md">$285.00</span>
+<button class="text-warm-white font-label-caps text-[10px] border-b border-primary">ADD TO BAG</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="swiper-slide product-card">
+<div class="relative group h-[500px] bg-deep-charcoal overflow-hidden rounded-lg">
+<img alt="Midnight Bloom" class="w-full h-full object-cover transition-transform duration-700 hover-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdKqyjGnXMK0lOGBSzI_NpFYd9hX3kFEyQKtXfFun_K7IF-ftOKnZrF1LyEDSHN0un_-dcLQI347OINwYuzE5lWYxV5JB61mNCKGLire65m1wS0E-zsKSSC_AR8y8OIN0hYWjFbA5zR2kZw0vieNk60VwuFFwcRPvzQbgdpfeI3sAMmvzWiw9DbZnDqhHzLA90jFETe_QvUJhJ02SSxXZL_--jk5RW_sgdfN7eVb9q8vthes8WuTnfB6lFE3JX2gRS1Trh562T9hg"/>
+<div class="absolute bottom-0 left-0 w-full glass p-8 translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+<p class="font-label-caps text-[10px] text-primary mb-1">FLORAL NOIR</p>
+<h4 class="font-headline-md text-warm-white mb-2">Midnight Bloom</h4>
+<div class="flex justify-between items-center">
+<span class="text-champagne-gold font-body-md">$240.00</span>
+<button class="text-warm-white font-label-caps text-[10px] border-b border-primary">ADD TO BAG</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="swiper-slide product-card">
+<div class="relative group h-[500px] bg-deep-charcoal overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform duration-700 hover-zoom" data-alt="Luxurious perfume bottle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfO_RCOMWm-8IvtKscZkfHm8_Iw-lPHtEfkjMBGXzpLcup8vUXdnGsNPaH4qE2-vdlTHvOJ2p5WDbf8a-CFZAZ0vOj7Se_5JeXTZuYB3it6I--fS284a-iKNkCizMkfnxAk4b8mX2BJmHN1erT-1h_w1-9_tbR3ms9mLhbrXqBkzXGQ06YvBm811VIUkUhFL6tJJ1xZqDbNwL_7KLsOgjzakHzq_Z2DMQ9WeR0qQgvL3Q1S0BJFGbX9HWy3e6Ne7Mk5TOT5y9ldCI"/>
+<div class="absolute bottom-0 left-0 w-full glass p-8 translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+<p class="font-label-caps text-[10px] text-primary mb-1">CITRUS FRESH</p>
+<h4 class="font-headline-md text-warm-white mb-2">L'Eclat</h4>
+<div class="flex justify-between items-center">
+<span class="text-champagne-gold font-body-md">$195.00</span>
+<button class="text-warm-white font-label-caps text-[10px] border-b border-primary">ADD TO BAG</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="swiper-slide product-card">
+<div class="relative group h-[500px] bg-deep-charcoal overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover transition-transform duration-700 hover-zoom" data-alt="Smoky Amber perfume" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwLqY6FUnbBLUNhrjuC0HJWGqqv5dLBw3UKKlo48YyoTth3XLBRPTPydxqPx2Y8YJbqj-VoS_Axo4RXUGBPmLbR4m4YE6Umah-Bi1abuBoAp-VW74R738H-65EhPitn8N9JhWWHuyCvI2GfDzvbHVQZI4GEWZYfjdCbcmNiK49AVjcB0peD8Jno9uSbYn6oPMxke4ou7u2SVM27-N5X8Uz2q4PXMsGDYlj2b2eC0CKGcA5lEIvRAvNp-Pu1-61Nc54o37jkpLCznY"/>
+<div class="absolute bottom-0 left-0 w-full glass p-8 translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+<p class="font-label-caps text-[10px] text-primary mb-1">SMOKY AMBER</p>
+<h4 class="font-headline-md text-warm-white mb-2">Amber Noir</h4>
+<div class="flex justify-between items-center">
+<span class="text-champagne-gold font-body-md">$310.00</span>
+<button class="text-warm-white font-label-caps text-[10px] border-b border-primary">ADD TO BAG</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Brand Story -->
+<section class="py-section-padding bg-matte-black">
+<div class="max-w-container-max-width mx-auto px-margin-desktop flex flex-col md:flex-row items-center gap-20">
+<div class="w-full md:w-1/2 relative reveal">
+<img alt="The Craftsmanship" class="w-full h-[700px] object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQmIem9ImCPrbyiEbO75LWKjuE0RBuPwfEMRY_JbdUFmnTJjn7v5U4dHd6R8Rx931dGIUROiOIW3WvK3620q-m_fUWVCvu4I5DDzdMBGjDNOj0aAT5NDkAJg0RUZz_ZEOGjURjxm2hcch731z6KpQowQ9Zsaz_XsLQCk9bIXaU8fvKhbzSCAUkeNVIKIsniwuMPefF5RjqM_f6_WqMmeBwyLGwVvQj4iwMx4Y_nnMd4jMRdcmObI3BsHExXBbY5dpvKx9u4ZUOyPU"/>
+<div class="absolute -bottom-10 -right-10 w-64 h-64 bg-champagne-gold/10 blur-3xl rounded-full"></div>
+</div>
+<div class="w-full md:w-1/2 reveal">
+<h2 class="font-label-caps text-label-caps text-primary mb-4">THE LUMORA PHILOSOPHY</h2>
+<h3 class="font-headline-lg text-warm-white mb-8">Artistry in every drop</h3>
+<p class="font-body-lg text-body-lg text-on-secondary-container mb-8 leading-relaxed">
+                    At Lumora, we believe fragrance is the most intimate form of storytelling. Each scent is a careful orchestration of the world's rarest ingredients—sustainably sourced and masterfully blended.
+                </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-12 italic">
+                    "We don't just create perfumes; we capture fleeting moments and transform them into enduring memories."
+                </p>
+<button class="btn-ripple font-label-caps text-label-caps text-primary border-b border-primary pb-2 tracking-[0.3em] hover:text-warm-white hover:border-warm-white transition-colors">OUR HERITAGE</button>
+</div>
+</div>
+</section>
+<!-- Fragrance Categories Grid -->
+<section class="py-section-padding bg-surface">
+<div class="px-margin-desktop mb-16 text-center reveal">
+<h2 class="font-label-caps text-label-caps text-primary mb-2">EXPLORE GENRES</h2>
+<h3 class="font-headline-lg text-warm-white">Olfactory Journeys</h3>
+</div>
+<div class="max-w-container-max-width mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-6 h-[600px]">
+<div class="group relative overflow-hidden rounded-lg reveal col-span-1 md:col-span-2">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Oud collection background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1_uwDgqlKOFDwNZuUUeU5HudzzOkCe1sBIAqB5PL3o6pnIqYfYmSRMWB6hE1ztWYowOEOW3sTlovLSf8KEHhLlfwDSNOyf2gbiKuDZzTMsqPyVyP05aeEeYZuqSLVUdbhu5ECaQRLSRtloHUwNtlQ5rWAt_8mbU3Wwge5vUUeh3IZ43E4eaXERtEfV3J7JNXOjDbWSKKkSQvC_LwfEY1wTKmxrVPjmNWWL91uQgpt9J88SbcSIznEX90vPezhn7q7xsANW_zO2U4"/>
+<div class="absolute inset-0 bg-matte-black/40 group-hover:bg-matte-black/20 transition-colors duration-500"></div>
+<div class="absolute bottom-10 left-10">
+<h4 class="font-headline-md text-warm-white mb-2">Oud Collection</h4>
+<p class="font-label-caps text-label-caps text-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500">EXPLORE DARKNESS</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg reveal">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Floral essence background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9dBWgKSU4ViJhJM9Wigqez0YJJkqevagXXmMjb_eeQRU5cXF3wAQ4b1120X0PO_y6fLJ_oSMuhIdp10LPJ5lq5joruU5ukBCQFWH5TnNBq1nZgdSzS6Fqjow7Vx6eaCVRQQZ-cRddzWgHrVIYlR2yBoYwp1e59oDazhGTx5wELFrfqiHnPFx_6iZllw5oVPr5WC7S_1dFtlTJwFqsXlZK03A6u7Ee9D7hOKtmHWAT2qVe5IrK-uvFpBIx14blLc3aB--52DNwxoY"/>
+<div class="absolute inset-0 bg-matte-black/40 group-hover:bg-matte-black/20 transition-colors duration-500"></div>
+<div class="absolute bottom-10 left-10">
+<h4 class="font-headline-md text-warm-white mb-2">Floral Essence</h4>
+<p class="font-label-caps text-label-caps text-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500">DISCOVER PURITY</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg reveal">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Modern elite background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjhLj-U4TJUHyzPlmMrluNc3-0dzB0Bu_4LdtwwfgSUdOGcQ8JUVeNspcwadNBj8vxe6Q_gIb-5oNWXF_dnAltKuqPLjRSaJfh0XbPnyIAbg-ZaFPHCBMCHcmkykTU3f_lQDRY503uobimDDgaiEtf0-mKbp59grQ3th1btB5a9vLoSZRNY7wecAE8pdlNPfMfdk4iEQmxCatBmeumUfURSCvT91e27gozfo-tj-MggdDwKuW1ciEorq28u-cNwNna6_NIoJo0mAw"/>
+<div class="absolute inset-0 bg-matte-black/40 group-hover:bg-matte-black/20 transition-colors duration-500"></div>
+<div class="absolute bottom-10 left-10">
+<h4 class="font-headline-md text-warm-white mb-2">Modern Elite</h4>
+<p class="font-label-caps text-label-caps text-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500">OWN THE PRESENT</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Banner -->
+<section class="relative h-[60vh] flex items-center justify-center bg-matte-black overflow-hidden" id="experience-banner">
+<canvas class="absolute inset-0 z-0" id="particles"></canvas>
+<div class="relative z-10 text-center px-margin-mobile reveal">
+<h2 class="font-display-hero text-headline-lg md:text-[72px] text-warm-white leading-tight">Luxury is an <span class="italic text-primary">Invisible</span> Signature</h2>
+<div class="w-24 h-px bg-primary mx-auto mt-12"></div>
+</div>
+</section>
+<!-- Best Sellers -->
+<section class="py-section-padding bg-matte-black">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-20 reveal">
+<div>
+<h2 class="font-label-caps text-label-caps text-primary mb-2">MOST COVETED</h2>
+<h3 class="font-headline-lg text-warm-white">The Best Sellers</h3>
+</div>
+<button class="hidden md:block font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors">VIEW ALL</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Product 1 -->
+<div class="reveal">
+<div class="relative aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden group mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Eclat d'Or bottle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0tnn9UnHZrSxSCcnxg0HKR1Tw4AM_ymnK_3wi17wyj4BBOyrDXINwmCJ68tfzXSzXdzRevdsM3Prr7IWePg4tt-FOkM48G3OuNWMtVtVe7mLY6aCdEsf3U4fCRziX_vSRivRMXD71tfG9Nv7T3ZRbtQaP-SMof6cZD76WgMLnmvt8o_0Q68Dt2LGdRnpbTIcAdlqK8cos3D_jgAY0SYP1gDmBQfNxbHqiNXQdi69AI17L5Nx_q9aZ5AulNoj15riw9xjjlJgpQ80"/>
+<div class="absolute inset-0 bg-matte-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
+</div>
+<p class="font-label-caps text-[11px] text-primary tracking-widest mb-1">SIGNATURE SCENT</p>
+<h4 class="font-headline-md text-warm-white mb-2">Eclat d'Or</h4>
+<p class="font-body-md text-on-secondary-container mb-6">Notes of Saffron, Jasmine, and Ambergris.</p>
+<p class="text-champagne-gold font-body-lg">$290.00</p>
+</div>
+<!-- Product 2 -->
+<div class="reveal" style="transition-delay: 100ms;">
+<div class="relative aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden group mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Midnight Bloom bottle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUgq9a8tmRE0BA2seVFs-6J6WjluI33K9pOPrli5ahDeUmgun9-poWIfPPSUh9nhlUvop7tOKhVKp9NsS1VxeCCQGPdgboRKA79nf10UT0zLX9suKHV1Y4J8qLHNpGirqkEqpR4EREp3F0xzujfn08ZoezMFSBoEVGICnYcPR1bwsaOEeSkY5Nm7IaX9fRVHQqR68ing6zwCSvvAzupvA3_IZigNh0UJ93CwpiT3gwaUkkkHjI2CwvgEbDNbsYzjz03R7fJioOp2I"/>
+<div class="absolute inset-0 bg-matte-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
+</div>
+<p class="font-label-caps text-[11px] text-primary tracking-widest mb-1">NOCTURNAL COLLECTION</p>
+<h4 class="font-headline-md text-warm-white mb-2">Midnight Bloom</h4>
+<p class="font-body-md text-on-secondary-container mb-6">Tuberose, Patchouli, and Dark Cocoa.</p>
+<p class="text-champagne-gold font-body-lg">$245.00</p>
+</div>
+<!-- Product 3 -->
+<div class="reveal" style="transition-delay: 200ms;">
+<div class="relative aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden group mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Imperial Oud bottle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7j1gj9OTQv5fmEzFxKKMdrBwCcx3fe2RwKOpU9wg3yQQvUIQsv-j0epN2LxykTStPEGbomOaEBroPC7SaW9NZ4dvRIgcxd43DC2cn89OuzK9nx_z8nJ5U0zV9HezxPIOwLz3O8pbqxO3F6noAupmcOnrLqfvu_Mvlh_OUNi9422caVD77OuKZlENfqrACA9rMMUcmncT6Bl2CXuZy55sLfHMMty6uCEppOPhz1tY8cGPEsrpTGBPZge1W_ag5A31H-wHV8J8BJCw"/>
+<div class="absolute inset-0 bg-matte-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
+</div>
+<p class="font-label-caps text-[11px] text-primary tracking-widest mb-1">ULTIMATE LUXURY</p>
+<h4 class="font-headline-md text-warm-white mb-2">Imperial Oud</h4>
+<p class="font-body-md text-on-secondary-container mb-6">Smoky Leather, Rose, and Aged Agarwood.</p>
+<p class="text-champagne-gold font-body-lg">$420.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Instagram Gallery -->
+<section class="bg-matte-black px-gutter pb-section-padding">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="aspect-square reveal overflow-hidden rounded-lg group">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Lifestyle perfume" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmlGO_NR44kBVEyhss6UZXdFvrV1XyMp0jE-2fBXYiOAgqfJXw6ro0i51GIlh_qOEdmui1rCA9jgAX4sI-aaGme0CCgmQ0pFKBc4h-_zi-BTCGmB50QPjuHpTI0nzF6DBmsmPH5slFdgYsZASzt-NhtPNo_UkYKMhGFSRc2KEVp8g3P1u-7GX2Ftq9EpBPy9ZJGhOPtc8nusKZuhe35vs6gY8PHRKVqytd9uzL5KvTGO4FG9eMRgmy4FOP2695Zo4YKK3iEaJMU74"/>
+</div>
+<div class="aspect-square reveal overflow-hidden rounded-lg group" style="transition-delay: 100ms;">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Perfume mist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTKnt6QjmDK_YuBvHQSuwtfWArgM6R-9QiRcXNdBBQyVS3qzABiMaDFvZiTBFD613ez26WyXfbGiApd_mQRm7psrie0rscqOj0HRzomVSphBx37-pEPX0-E9n0-b6uQJZcjF5f3Rm5nGW46iXQunkGkGTVa-uKVjy1pXSrvpXP0K41mQZZ_HUKr1sLYvrw3yLbUA3m3ebGslw9J8-QgCgXJxo5L93pLwWnlyEDBUJgyOC7QnueRZ3VVMqcdSRzpyeE2ENl9QXHgGw"/>
+</div>
+<div class="aspect-square reveal overflow-hidden rounded-lg group" style="transition-delay: 200ms;">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Boutique interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKSLsThZPxRMlLiZ-JdECjZIBZWk6ZoS0sqvQBhgoPLxEyvXz1ogtVOikvySWP72v8W9ki43alPZps57TifEfl1H4VbQ3v4O1dpVfNlUA0AdwMuxjpKdzDFzXDl5KqO0xXcPwv9eIvmFRo2sBNEAZE0jH0yDmnEW206KDUtAl-vBm96V25XgUf_skfyd30XxGS6O6nj3BBqDS26-tEuS8libRroBfaWKZyxq00vKE1wLt280CH-nq3fKkKh4HH47aJkccta-3vLz4"/>
+</div>
+<div class="aspect-square reveal overflow-hidden rounded-lg group" style="transition-delay: 300ms;">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Perfume flat lay" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKc2xEPo-94MLrpshL-aek5YY5wQV_c7cvixaqf-hLqWcqX1bIiXECjYBVVW5bf41jHfmk_v1grV9tYqYeNQx8F8zXMnIFSrLBZwhQfqcx-o9zhzHJbUg8lBpQzXyKErd7gDR88l6mCMdSfY40L92ZiwIvqjhS8F8bvf2iergKTOnAAK--XY061lieHCfaUObE4hO-F2U1Pv7oe53S8bOZ0G7lUe1akLVyIMEbspnc1P0wr-ql0cKx7n9MqZ_h_qYpIkSKNE35CDY"/>
+</div>
+</div>
+</section>
+<!-- Newsletter -->
+<section class="py-section-padding bg-matte-black">
+<div class="max-w-4xl mx-auto text-center px-margin-mobile reveal">
+<h3 class="font-headline-lg text-warm-white mb-6">Join the Inner Circle</h3>
+<p class="font-body-md text-on-secondary-container mb-12 max-w-lg mx-auto">Be the first to experience our limited edition releases and exclusive boutique events.</p>
+<form class="flex flex-col md:flex-row gap-4 max-w-xl mx-auto">
+<input class="flex-1 bg-transparent border-b border-primary py-4 px-2 text-warm-white focus:outline-none focus:border-warm-white transition-colors font-body-md" placeholder="Your Email Address" type="email"/>
+<button class="btn-ripple bg-champagne-gold text-matte-black px-12 py-4 rounded-full font-button-text hover:bg-primary transition-colors glow-hover" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-section-padding bg-matte-black">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="flex flex-col items-center gap-unit mb-20">
+<div class="font-display-hero text-headline-lg tracking-tighter text-primary mb-8">LUMORA</div>
+<div class="flex gap-12 mb-12">
+<a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors duration-400" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors duration-400" href="#">Facebook</a>
+<a class="font-label-caps text-label-caps text-on-secondary-container hover:text-primary transition-colors duration-400" href="#">Twitter</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-x-20 gap-y-8 w-full text-center border-t border-outline-variant/10 pt-16">
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-primary transition-colors duration-400" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-primary transition-colors duration-400" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-primary transition-colors duration-400" href="#">Shipping &amp; Returns</a>
+<a class="font-body-md text-body-md text-on-secondary-container hover:text-primary transition-colors duration-400" href="#">Contact Us</a>
+</div>
+<div class="mt-20 font-body-md text-body-md text-on-surface-variant/40 tracking-widest uppercase">
+                    © 2024 LUMORA PERFUMES. ALL RIGHTS RESERVED.
+                </div>
+</div>
+</div>
+</footer>
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+        // Smooth Scroll - Lenis
+        const lenis = new Lenis();
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        // Custom Cursor Trail
+        const cursor = document.getElementById('custom-cursor');
+        const glow = document.getElementById('cursor-glow');
+        
+        let mouseX = 0, mouseY = 0;
+        let ballX = 0, ballY = 0;
+        let glowX = 0, glowY = 0;
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+        });
+
+        function animateCursor() {
+            ballX += (mouseX - ballX) * 0.2;
+            ballY += (mouseY - ballY) * 0.2;
+            glowX += (mouseX - glowX) * 0.1;
+            glowY += (mouseY - glowY) * 0.1;
+
+            cursor.style.transform = `translate(${ballX}px, ${ballY}px)`;
+            glow.style.transform = `translate(${glowX - 16}px, ${glowY - 16}px)`;
+            
+            requestAnimationFrame(animateCursor);
+        }
+        animateCursor();
+
+        document.querySelectorAll('button, a, span, .swiper-slide').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                gsap.to(cursor, { scale: 3, opacity: 0.5, duration: 0.3 });
+                gsap.to(glow, { scale: 2, opacity: 0.8, duration: 0.3 });
+            });
+            el.addEventListener('mouseleave', () => {
+                gsap.to(cursor, { scale: 1, opacity: 1, duration: 0.3 });
+                gsap.to(glow, { scale: 1, opacity: 0.3, duration: 0.3 });
+            });
+        });
+
+        // Sticky Nav & Glassmorphism
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            const heroHeight = document.getElementById('hero-section').offsetHeight;
+            
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-matte-black/60', 'backdrop-blur-xl', 'py-4', 'border-outline-variant/20');
+                nav.classList.remove('py-unit', 'border-transparent');
+            } else {
+                nav.classList.remove('bg-matte-black/60', 'backdrop-blur-xl', 'py-4', 'border-outline-variant/20');
+                nav.classList.add('py-unit', 'border-transparent');
+            }
+        });
+
+        // GSAP Animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero Parallax on Mouse Move (canvas handles its own parallax internally)
+        const heroSection = document.getElementById('hero-section');
+        const heroContent = document.getElementById('hero-content');
+
+        heroSection.addEventListener('mousemove', (e) => {
+            const { clientX, clientY } = e;
+            const xPos = (clientX / window.innerWidth - 0.5) * 30;
+            const yPos = (clientY / window.innerHeight - 0.5) * 30;
+            gsap.to(heroContent, { x: -xPos * 0.5, y: -yPos * 0.5, duration: 1, ease: "power2.out" });
+        });
+
+        // Entrance Reveals
+        gsap.utils.toArray(".reveal").forEach(el => {
+            gsap.from(el, {
+                y: 60,
+                opacity: 0,
+                duration: 1.2,
+                ease: "power3.out",
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 85%",
+                    toggleActions: "play none none reverse"
+                }
+            });
+        });
+
+        // Swiper Initialization
+        const swiper = new Swiper(".productSwiper", {
+            slidesPerView: 1.2,
+            spaceBetween: 24,
+            speed: 800,
+            grabCursor: true,
+            navigation: {
+                nextEl: ".swiper-next",
+                prevEl: ".swiper-prev",
+            },
+            breakpoints: {
+                768: { slidesPerView: 2.5 },
+                1024: { slidesPerView: 3.5 },
+            }
+        });
+
+        // Particle System for Experience Banner
+        const canvas = document.getElementById('particles');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = canvas.parentElement.offsetWidth;
+            canvas.height = canvas.parentElement.offsetHeight;
+        }
+
+        class Particle {
+            constructor() {
+                this.init();
+            }
+            init() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 1.5 + 0.5;
+                this.speedX = Math.random() * 0.4 - 0.2;
+                this.speedY = Math.random() * 0.4 - 0.2;
+                this.opacity = Math.random() * 0.5 + 0.2;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+                if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+            }
+            draw() {
+                ctx.fillStyle = `rgba(212, 175, 55, ${this.opacity})`;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function initParticles() {
+            particles = [];
+            for (let i = 0; i < 120; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animateParticles);
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+        initParticles();
+        animateParticles();
+
+        // Button Ripple Effect
+        document.querySelectorAll('.btn-ripple').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const x = e.clientX - e.target.getBoundingClientRect().left;
+                const y = e.clientY - e.target.getBoundingClientRect().top;
+                
+                const ripple = document.createElement('span');
+                ripple.className = 'ripple';
+                ripple.style.left = `${x}px`;
+                ripple.style.top = `${y}px`;
+                
+                this.appendChild(ripple);
+                
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+    </script>
+
+    <!-- Hero Cinematic Canvas Animation -->
+    <script>
+    (function () {
+        const canvas = document.getElementById('hero-canvas');
+        const ctx = canvas.getContext('2d');
+        let W = 0, H = 0;
+        let heroMouseX = 0, heroMouseY = 0;
+        let heroTargetMX = 0, heroTargetMY = 0;
+        let time = 0;
+
+        function resize() {
+            W = canvas.width  = canvas.parentElement.offsetWidth;
+            H = canvas.height = canvas.parentElement.offsetHeight;
+            heroMouseX = W * 0.5;
+            heroMouseY = H * 0.5;
+            heroTargetMX = heroMouseX;
+            heroTargetMY = heroMouseY;
+        }
+
+        /* ─── Smoke ──────────────────────────────── */
+        class Smoke {
+            constructor(stagger) { this.reset(stagger); }
+            reset(stagger) {
+                this.x  = W * (0.15 + Math.random() * 0.7);
+                this.y  = stagger ? Math.random() * H : H + 60;
+                this.r  = 50 + Math.random() * 110;
+                this.vy = -(0.12 + Math.random() * 0.22);
+                this.vx = (Math.random() - 0.5) * 0.15;
+                this.alpha = 0;
+                this.peak  = 0.035 + Math.random() * 0.06;
+                this.fi    = 0.0012 + Math.random() * 0.001;
+                this.gold  = Math.random() > 0.4;
+            }
+            update() {
+                this.y  += this.vy;
+                this.x  += this.vx;
+                this.r  += 0.12;
+                if (this.alpha < this.peak) this.alpha += this.fi;
+                if (this.y < H * 0.32) this.alpha -= this.fi * 0.9;
+                if (this.alpha <= 0 && this.y < H * 0.1) this.reset(false);
+            }
+            draw() {
+                const g = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, this.r);
+                if (this.gold) {
+                    g.addColorStop(0, `rgba(212,175,55,${this.alpha})`);
+                    g.addColorStop(1, 'rgba(212,175,55,0)');
+                } else {
+                    g.addColorStop(0, `rgba(195,160,50,${this.alpha * 0.55})`);
+                    g.addColorStop(1, 'rgba(195,160,50,0)');
+                }
+                ctx.fillStyle = g;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        /* ─── Bokeh ──────────────────────────────── */
+        class Bokeh {
+            constructor() { this.reset(); }
+            reset() {
+                this.x    = Math.random() * W;
+                this.y    = Math.random() * H;
+                this.r    = 6 + Math.random() * 52;
+                this.a    = 0.025 + Math.random() * 0.11;
+                this.ph   = Math.random() * Math.PI * 2;
+                this.ps   = 0.003 + Math.random() * 0.004;
+                this.vx   = (Math.random() - 0.5) * 0.22;
+                this.vy   = -(0.04 + Math.random() * 0.13);
+            }
+            update() {
+                this.x  += this.vx;
+                this.y  += this.vy;
+                this.ph += this.ps;
+                if (this.y < -100 || this.x < -100 || this.x > W + 100) this.reset();
+            }
+            draw() {
+                const pa = this.a * (0.55 + Math.sin(this.ph) * 0.45);
+                const g  = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, this.r);
+                g.addColorStop(0,   `rgba(212,175,55,${pa})`);
+                g.addColorStop(0.4, `rgba(212,175,55,${pa * 0.35})`);
+                g.addColorStop(1,   'rgba(212,175,55,0)');
+                ctx.fillStyle = g;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        /* ─── Sparkle ────────────────────────────── */
+        class Sparkle {
+            constructor(stagger) { this.reset(stagger); }
+            reset(stagger) {
+                this.x    = Math.random() * W;
+                this.y    = stagger ? Math.random() * H : H * (0.3 + Math.random() * 0.7);
+                this.life = 0;
+                this.max  = 70 + Math.random() * 130;
+                this.sz   = 0.6 + Math.random() * 2.2;
+                this.vx   = (Math.random() - 0.5) * 0.35;
+                this.vy   = -(0.15 + Math.random() * 0.45);
+            }
+            update() {
+                this.x   += this.vx;
+                this.y   += this.vy;
+                this.life++;
+                if (this.life > this.max) this.reset(false);
+            }
+            draw() {
+                const t = this.life / this.max;
+                const a = Math.sin(t * Math.PI) * 0.75;
+                ctx.fillStyle = `rgba(242,202,80,${a})`;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.sz * Math.sin(t * Math.PI), 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        let smokes, bokehs, sparkles;
+
+        function init() {
+            resize();
+            smokes   = Array.from({ length: 28 }, (_, i) => new Smoke(true));
+            bokehs   = Array.from({ length: 16 }, () => new Bokeh());
+            sparkles = Array.from({ length: 55 }, (_, i) => { const s = new Sparkle(true); s.life = Math.random() * s.max; return s; });
+        }
+
+        /* ─── Draw layers ────────────────────────── */
+        function drawBg() {
+            const mx = W * 0.5 + (heroMouseX - W * 0.5) * 0.04;
+            const my = H * 0.42 + (heroMouseY - H * 0.5) * 0.025;
+            const g  = ctx.createRadialGradient(mx, my, 0, mx, my, W * 0.78);
+            g.addColorStop(0,   '#1e1505');
+            g.addColorStop(0.18,'#130e04');
+            g.addColorStop(0.5, '#0d0b03');
+            g.addColorStop(1,   '#0B0B0B');
+            ctx.fillStyle = g;
+            ctx.fillRect(0, 0, W, H);
+        }
+
+        function drawRays() {
+            const cx = W * 0.5  + (heroMouseX - W * 0.5) * 0.035;
+            const cy = H * 0.36 + (heroMouseY - H * 0.5) * 0.02;
+            ctx.save();
+            ctx.globalCompositeOperation = 'screen';
+            for (let i = 0; i < 7; i++) {
+                const ang   = time * 0.00035 + (i / 7) * Math.PI * 2;
+                const len   = H * 1.65;
+                const ex    = cx + Math.cos(ang) * len;
+                const ey    = cy + Math.sin(ang) * len;
+                const alpha = 0.018 + Math.sin(time * 0.0028 + i * 0.9) * 0.008;
+                const g     = ctx.createLinearGradient(cx, cy, ex, ey);
+                g.addColorStop(0,    `rgba(212,175,55,${alpha})`);
+                g.addColorStop(0.12, `rgba(212,175,55,${alpha * 0.45})`);
+                g.addColorStop(1,    'rgba(212,175,55,0)');
+                ctx.strokeStyle = g;
+                ctx.lineWidth   = 55 + Math.sin(time * 0.005 + i * 1.4) * 18;
+                ctx.beginPath();
+                ctx.moveTo(cx, cy);
+                ctx.lineTo(ex, ey);
+                ctx.stroke();
+            }
+            ctx.restore();
+        }
+
+        function drawBottle() {
+            const cx = W * 0.5  + (heroMouseX - W * 0.5) * -0.018;
+            const cy = H * 0.52 + (heroMouseY - H * 0.5) * -0.01;
+            const brt = Math.sin(time * 0.007) * 0.03;
+            const al  = 0.17 + brt;
+
+            ctx.save();
+
+            /* aura glow */
+            const aura = ctx.createRadialGradient(cx, cy, 0, cx, cy, 210);
+            aura.addColorStop(0,   `rgba(212,175,55,${0.09 + brt * 0.6})`);
+            aura.addColorStop(0.45,'rgba(212,175,55,0.03)');
+            aura.addColorStop(1,   'rgba(212,175,55,0)');
+            ctx.fillStyle = aura;
+            ctx.beginPath();
+            ctx.arc(cx, cy, 210, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.shadowBlur  = 28;
+            ctx.shadowColor = 'rgba(212,175,55,0.28)';
+            ctx.strokeStyle = `rgba(212,175,55,${al})`;
+            ctx.lineWidth   = 1;
+
+            /* body */
+            const bw = 86, bh = 215, br = 9;
+            const bx = cx - bw / 2, by = cy - bh * 0.44;
+
+            ctx.beginPath();
+            ctx.moveTo(bx + br, by);
+            ctx.lineTo(bx + bw - br, by);
+            ctx.arcTo(bx + bw, by,      bx + bw, by + br,      br);
+            ctx.lineTo(bx + bw, by + bh - br);
+            ctx.arcTo(bx + bw, by + bh,  bx + bw - br, by + bh, br);
+            ctx.lineTo(bx + br, by + bh);
+            ctx.arcTo(bx, by + bh, bx, by + bh - br, br);
+            ctx.lineTo(bx, by + br);
+            ctx.arcTo(bx, by, bx + br, by, br);
+            ctx.closePath();
+
+            const bf = ctx.createLinearGradient(bx, by, bx + bw, by);
+            bf.addColorStop(0,    'rgba(212,175,55,0.015)');
+            bf.addColorStop(0.22, 'rgba(212,175,55,0.06)');
+            bf.addColorStop(0.78, 'rgba(212,175,55,0.04)');
+            bf.addColorStop(1,    'rgba(212,175,55,0.01)');
+            ctx.fillStyle = bf;
+            ctx.fill();
+            ctx.stroke();
+
+            /* highlight streak */
+            ctx.save();
+            ctx.shadowBlur = 0;
+            ctx.strokeStyle = `rgba(255,235,110,${al * 0.55})`;
+            ctx.lineWidth   = 0.5;
+            ctx.beginPath();
+            ctx.moveTo(bx + 13, by + 18);
+            ctx.lineTo(bx + 13, by + bh - 18);
+            ctx.stroke();
+            ctx.restore();
+
+            ctx.shadowBlur  = 22;
+            ctx.shadowColor = 'rgba(212,175,55,0.28)';
+            ctx.strokeStyle = `rgba(212,175,55,${al})`;
+            ctx.lineWidth   = 1;
+
+            /* neck (tapered bezier) */
+            const nw = 27, nh = 50;
+            const nx = cx - nw / 2, ny = by - nh;
+            const lOff = (bw - nw) / 2;
+
+            ctx.beginPath();
+            ctx.moveTo(bx + lOff,       by);
+            ctx.bezierCurveTo(bx + lOff, by - nh * 0.45, nx, ny + nh * 0.55, nx, ny);
+            ctx.lineTo(nx + nw, ny);
+            ctx.bezierCurveTo(nx + nw, ny + nh * 0.55, bx + lOff + nw, by - nh * 0.45, bx + lOff + nw, by);
+            ctx.stroke();
+
+            /* cap */
+            const cw = 44, ch = 31;
+            const capx = cx - cw / 2, capy = ny - ch;
+
+            ctx.beginPath();
+            ctx.moveTo(capx,       ny);
+            ctx.lineTo(capx - 2,   ny - ch * 0.52);
+            ctx.lineTo(capx + 5,   capy);
+            ctx.lineTo(capx + cw - 5, capy);
+            ctx.lineTo(capx + cw + 2, ny - ch * 0.52);
+            ctx.lineTo(capx + cw, ny);
+            ctx.closePath();
+
+            const cf = ctx.createLinearGradient(capx, capy, capx + cw, capy);
+            cf.addColorStop(0,   'rgba(212,175,55,0.04)');
+            cf.addColorStop(0.5, 'rgba(212,175,55,0.13)');
+            cf.addColorStop(1,   'rgba(212,175,55,0.04)');
+            ctx.fillStyle = cf;
+            ctx.fill();
+            ctx.stroke();
+
+            /* label inset */
+            ctx.save();
+            ctx.shadowBlur  = 0;
+            ctx.strokeStyle = `rgba(212,175,55,${al * 0.35})`;
+            ctx.lineWidth   = 0.5;
+            const lbY = by + bh * 0.34, lbH = bh * 0.37;
+            ctx.strokeRect(bx + 14, lbY, bw - 28, lbH);
+
+            /* label text */
+            ctx.textAlign    = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillStyle    = `rgba(212,175,55,${al * 1.3})`;
+            ctx.font         = '600 9px Montserrat, sans-serif';
+            ctx.fillText('L U M O R A', cx, lbY + lbH * 0.33);
+            ctx.fillStyle = `rgba(212,175,55,${al * 0.75})`;
+            ctx.font      = '300 6px Montserrat, sans-serif';
+            ctx.fillText('E A U  D E  P A R F U M', cx, lbY + lbH * 0.63);
+            ctx.restore();
+
+            /* faint mist wisps rising from cap */
+            ctx.save();
+            ctx.globalAlpha = al * 0.6;
+            for (let i = 0; i < 3; i++) {
+                const wt  = ((time * 0.012 + i * 1.3) % 1);
+                const wx  = cx + Math.sin(time * 0.025 + i * 2.1) * 10;
+                const wy  = capy - wt * 55;
+                const war = (1 - wt) * 12;
+                const wg  = ctx.createRadialGradient(wx, wy, 0, wx, wy, war);
+                wg.addColorStop(0, 'rgba(212,175,55,0.25)');
+                wg.addColorStop(1, 'rgba(212,175,55,0)');
+                ctx.fillStyle = wg;
+                ctx.beginPath();
+                ctx.arc(wx, wy, war, 0, Math.PI * 2);
+                ctx.fill();
+            }
+            ctx.restore();
+
+            ctx.restore();
+        }
+
+        function drawVignette() {
+            const g = ctx.createRadialGradient(W * 0.5, H * 0.5, W * 0.28, W * 0.5, H * 0.5, W * 0.88);
+            g.addColorStop(0, 'rgba(0,0,0,0)');
+            g.addColorStop(1, 'rgba(0,0,0,0.78)');
+            ctx.fillStyle = g;
+            ctx.fillRect(0, 0, W, H);
+        }
+
+        /* ─── Main loop ──────────────────────────── */
+        function loop() {
+            time++;
+
+            /* smooth mouse follow */
+            heroMouseX += (heroTargetMX - heroMouseX) * 0.06;
+            heroMouseY += (heroTargetMY - heroMouseY) * 0.06;
+
+            ctx.clearRect(0, 0, W, H);
+
+            drawBg();
+
+            ctx.globalCompositeOperation = 'screen';
+            drawRays();
+            ctx.globalCompositeOperation = 'source-over';
+
+            smokes.forEach(s  => { s.update(); s.draw(); });
+
+            ctx.globalCompositeOperation = 'screen';
+            bokehs.forEach(b  => { b.update(); b.draw(); });
+            ctx.globalCompositeOperation = 'source-over';
+
+            sparkles.forEach(s => { s.update(); s.draw(); });
+            drawBottle();
+            drawVignette();
+
+            requestAnimationFrame(loop);
+        }
+
+        document.getElementById('hero-section').addEventListener('mousemove', e => {
+            heroTargetMX = e.clientX;
+            heroTargetMY = e.clientY;
+        });
+
+        window.addEventListener('resize', init);
+        init();
+        loop();
+    })();
+    </script>
+</body></html>
